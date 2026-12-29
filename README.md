@@ -2,7 +2,7 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="images/hero.svg">
     <source media="(prefers-color-scheme: light)" srcset="images/hero-light.svg">
-    <img width="100%" alt="Rakib — automation, bots, API integrations and backend systems" src="images/hero.svg">
+    <img width="100%" alt="Rakib — researcher" src="images/hero.svg">
   </picture>
 </p>
 
@@ -58,17 +58,9 @@ Lately, in roughly the order I reach for them:
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-livid-three.vercel.app/activity?user=fevnem&amp;theme=dark&amp;style=dial">
-    <source media="(prefers-color-scheme: light)" srcset="https://github-stats-livid-three.vercel.app/activity?user=fevnem&amp;theme=light&amp;style=dial">
-    <img width="100%" alt="Contribution activity over the last 12 months — monthly spokes, total contributions, best month and peak week" src="https://github-stats-livid-three.vercel.app/activity?user=fevnem&amp;theme=dark&amp;style=dial">
-  </picture>
-</p>
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-livid-three.vercel.app/streak?user=fevnem&amp;theme=dark">
-    <source media="(prefers-color-scheme: light)" srcset="https://github-stats-livid-three.vercel.app/streak?user=fevnem&amp;theme=light">
-    <img alt="Contribution streak — total contributions, current streak and longest streak" src="https://github-stats-livid-three.vercel.app/streak?user=fevnem&amp;theme=dark">
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-livid-three.vercel.app/activity?user=fevnem&amp;theme=dark&amp;style=board">
+    <source media="(prefers-color-scheme: light)" srcset="https://github-stats-livid-three.vercel.app/activity?user=fevnem&amp;theme=light&amp;style=board">
+    <img width="100%" alt="Contribution activity — total contributions, current and longest streak, and weekly totals over the last 12 months" src="https://github-stats-livid-three.vercel.app/activity?user=fevnem&amp;theme=dark&amp;style=board">
   </picture>
 </p>
 
